@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+/* Press Start 2P (style Arcade Classic) */
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+/* Bungee */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+/* VT323 */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 3rem;
+    justify-content: center;
+    font-family: 'Press Start 2P' ;
+    text-align: center;
+    color: white;
+
+    margin: 20px;
+}
+
+p{
+    font-size: 2rem;
+    justify-content: center;
+    font-family: 'Bungee';
+    text-align: center;
+    color: red;
+    padding: 40px;
+    margin: 10px;
+}
+
+table{
+    border-collapse: separate;
+    tab-size: 4;
+    border-spacing: 0px;
+    white-space: pre;
+}
+
+td{
+    display: table-cell;
+    vertical-align: baseline;
+    unicode-bidi: isolate;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(10, 10, 48);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px;
+    margin: 50px;
+}
+
+#wrapper{
+    background-color: var(--gris-bleu);
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#zoneDeCombat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#choixBoutons{
+    align-items: center;
+    justify-content: center;
+}
